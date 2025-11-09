@@ -7,6 +7,9 @@ import destination from './destination'
 import blogPost from './blogPost'
 import testimonial from './testimonial'
 import localSpecialty from './localSpecialty'
+import aboutPage from './aboutPage'
+import contactPage from './contactPage'
+import siteSettings from './siteSettings'
 
 export const schemaTypes = [
   blockContent,
@@ -18,4 +21,7 @@ export const schemaTypes = [
   blogPost,
   testimonial,
   localSpecialty,
+  aboutPage,
+  contactPage,
+  siteSettings,
 ]

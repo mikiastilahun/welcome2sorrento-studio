@@ -306,56 +306,133 @@ const activities = [
   {
     name: 'Boat Tour to Capri',
     slug: 'boat-tour-capri',
-    category: 'water-activities',
+    category: 'boat-tours',
     duration: 'Full Day',
+    priceRange: '€€€',
+    priceDetails: '€70-120 per person',
+    rating: 4.9,
     description: 'Discover the legendary Blue Grotto and circumnavigate the stunning island of Capri.',
-    highlights: ['Blue Grotto', 'Faraglioni Rocks', 'Marina Piccola'],
-    bestFor: 'Everyone',
+    highlights: ['Blue Grotto', 'Faraglioni Rocks', 'Marina Piccola', 'Swimming Stops'],
+    included: ['Hotel pickup', 'Professional guide', 'Swimming equipment', 'Light refreshments'],
+    location: 'Marina Piccola',
+    meetingPoint: 'Marina Piccola Port - look for the blue flag',
+    bestTimeToVisit: 'April to October',
+    difficulty: 'easy',
+    featured: true,
+    order: 1,
   },
   {
     name: 'Cooking Class Experience',
     slug: 'cooking-class',
-    category: 'culinary',
+    category: 'cooking-classes',
     duration: '3-4 hours',
+    priceRange: '€€',
+    priceDetails: '€85 per person',
+    rating: 4.8,
     description: 'Learn to make authentic Italian pasta, pizza, and limoncello with local chefs.',
-    highlights: ['Hands-on Cooking', 'Local Recipes', 'Wine Tasting'],
-    bestFor: 'Food Lovers',
+    highlights: ['Hands-on Cooking', 'Local Recipes', 'Wine Tasting', 'Take recipes home'],
+    included: ['All ingredients', 'Wine pairing', 'Recipe booklet', 'Certificate'],
+    location: 'Sorrento Center',
+    bestTimeToVisit: 'Year-round',
+    difficulty: 'easy',
+    featured: true,
+    order: 2,
   },
   {
     name: 'Marina Grande Beach',
     slug: 'marina-grande-beach',
     category: 'beaches',
     duration: 'Half Day',
+    priceRange: 'free',
+    rating: 4.5,
     description: 'Relax at the charming fishing village beach with crystal-clear waters and local restaurants.',
-    highlights: ['Beach Clubs', 'Restaurants', 'Swimming'],
-    bestFor: 'Beach Lovers',
+    highlights: ['Beach Clubs', 'Restaurants', 'Swimming', 'Colorful Boats'],
+    location: 'Marina Grande',
+    bestTimeToVisit: 'May to September',
+    difficulty: 'easy',
+    order: 3,
   },
   {
     name: 'Walk to Punta Campanella',
     slug: 'punta-campanella-walk',
-    category: 'nature-hiking',
+    category: 'walking-tours',
     duration: '4-5 hours',
+    priceRange: 'free',
+    rating: 4.7,
     description: 'Scenic coastal hike through lemon groves with breathtaking views of the peninsula.',
-    highlights: ['Coastal Views', 'Lemon Groves', 'Ancient Ruins'],
-    bestFor: 'Active Travelers',
+    highlights: ['Coastal Views', 'Lemon Groves', 'Ancient Ruins', 'Wildlife'],
+    location: 'Termini, Massa Lubrense',
+    meetingPoint: 'Termini bus stop',
+    bestTimeToVisit: 'March to June, September to October',
+    difficulty: 'moderate',
+    order: 4,
   },
   {
-    name: 'Cloister of San Francesco',
-    slug: 'cloister-san-francesco',
-    category: 'cultural',
-    duration: '1 hour',
-    description: '14th-century monastery with peaceful gardens, often hosting concerts and events.',
-    highlights: ['Historic Architecture', 'Gardens', 'Art Exhibitions'],
-    bestFor: 'Culture Enthusiasts',
+    name: 'Pompeii & Vesuvius Day Trip',
+    slug: 'pompeii-vesuvius',
+    category: 'historical-sites',
+    duration: 'Full Day',
+    priceRange: '€€€',
+    priceDetails: '€95 per person including entrance fees',
+    rating: 4.9,
+    description: 'Explore the ancient ruins of Pompeii and hike to the crater of Mount Vesuvius.',
+    highlights: ['Ancient Ruins', 'Volcano Crater', 'Archaeological Site', 'Expert Guide'],
+    included: ['Transportation', 'Skip-the-line tickets', 'Professional guide', 'Lunch'],
+    location: 'Pickup from Sorrento',
+    bestTimeToVisit: 'Spring and Fall',
+    difficulty: 'moderate',
+    featured: true,
+    order: 5,
   },
   {
-    name: 'Corso Italia Shopping',
-    slug: 'corso-italia-shopping',
-    category: 'shopping',
+    name: 'Limoncello Tasting Tour',
+    slug: 'limoncello-tasting',
+    category: 'wine-tasting',
     duration: '2-3 hours',
-    description: 'Main shopping street with boutiques, local crafts, and limoncello shops.',
-    highlights: ['Local Crafts', 'Fashion', 'Souvenirs', 'Limoncello'],
-    bestFor: 'Shoppers',
+    priceRange: '€€',
+    priceDetails: '€45 per person',
+    rating: 4.6,
+    description: 'Visit lemon groves and learn the traditional process of making limoncello.',
+    highlights: ['Lemon Groves', 'Tasting Session', 'Local Production', 'Take bottle home'],
+    included: ['Transportation', 'Tastings', 'Limoncello bottle', 'Snacks'],
+    location: 'Massa Lubrense',
+    bestTimeToVisit: 'Year-round',
+    difficulty: 'easy',
+    order: 6,
+  },
+  {
+    name: 'Sunset Kayaking',
+    slug: 'sunset-kayaking',
+    category: 'water-sports',
+    duration: '2 hours',
+    priceRange: '€€',
+    priceDetails: '€55 per person',
+    rating: 4.7,
+    description: 'Paddle along the stunning coastline and watch the sunset over the Bay of Naples.',
+    highlights: ['Sunset Views', 'Coastal Caves', 'Swimming Stops', 'Photos'],
+    included: ['Kayak equipment', 'Safety gear', 'Guide', 'Waterproof bag'],
+    location: 'Marina del Cantone',
+    bestTimeToVisit: 'June to September',
+    difficulty: 'moderate',
+    order: 7,
+  },
+  {
+    name: 'Path of the Gods Hike',
+    slug: 'path-of-gods',
+    category: 'walking-tours',
+    duration: '5-6 hours',
+    priceRange: '€€',
+    priceDetails: '€60 per person',
+    rating: 5.0,
+    description: 'Spectacular hiking trail with breathtaking views of the Amalfi Coast.',
+    highlights: ['Panoramic Views', 'Ancient Path', 'Photo Stops', 'Local Villages'],
+    included: ['Expert guide', 'Transportation', 'Snacks and water'],
+    location: 'Agerola to Positano',
+    meetingPoint: 'Sorrento train station',
+    bestTimeToVisit: 'April to June, September to October',
+    difficulty: 'challenging',
+    featured: true,
+    order: 8,
   },
 ]
 
@@ -527,6 +604,187 @@ const localSpecialties = [
   },
 ]
 
+// Site Settings (Singleton)
+const siteSettings = {
+  _id: 'siteSettings',
+  _type: 'siteSettings',
+  title: 'Welcome2Sorrento',
+  homepageStats: {
+    happyTravelers: '5000+',
+    partnerHotels: '200+',
+    localGuides: '50+',
+    yearsExperience: '15+',
+  },
+  featuredSections: {
+    eat: {
+      title: 'Eat',
+      description: 'Discover authentic Italian cuisine and hidden culinary gems that locals love',
+    },
+    stay: {
+      title: 'Stay',
+      description: 'Find your perfect accommodation from luxury hotels to charming B&Bs',
+    },
+    do: {
+      title: 'Do',
+      description: 'Experience unforgettable activities and explore stunning attractions',
+    },
+  },
+  heroSection: {
+    title: 'Discover Sorrento',
+    subtitle: 'Your gateway to the Amalfi Coast, Capri, and Southern Italy\'s most breathtaking experiences',
+  },
+  sorrentoPageStats: {
+    restaurantCount: 45,
+    accommodationCount: 120,
+    activityCount: 30,
+  },
+  sorrentoIntro: {
+    title: 'Experience Authentic Sorrento',
+    description: 'Perched on dramatic cliffs overlooking the Bay of Naples, Sorrento is a sun-drenched paradise that has captivated travelers for centuries. From its fragrant lemon groves to historic piazzas, charming marinas to world-class restaurants, Sorrento offers an unforgettable blend of natural beauty, cultural richness, and Italian dolce vita.',
+  },
+  insiderTips: [
+    {
+      title: 'Best Time to Visit',
+      description: 'April-June and September-October offer perfect weather with fewer crowds',
+      icon: 'Sun',
+    },
+    {
+      title: 'Getting Around',
+      description: 'Walking is best in town, buses connect to the coast, ferries to islands',
+      icon: 'MapPin',
+    },
+    {
+      title: 'Local Etiquette',
+      description: 'Lunch is 1-3pm, dinner starts at 7:30pm. Dress modestly for churches',
+      icon: 'Users',
+    },
+    {
+      title: 'Save Money',
+      description: 'Book accommodations early, eat where locals eat, buy limoncello directly from producers',
+      icon: 'Award',
+    },
+  ],
+}
+
+// About Page (Singleton)
+const aboutPage = {
+  _id: 'aboutPage',
+  _type: 'aboutPage',
+  title: 'About Welcome2Sorrento',
+  subtitle: 'Sharing our love for Sorrento with travelers from around the world',
+  story: {
+    title: 'A Love Story with Sorrento',
+    content: [
+      {
+        _type: 'block',
+        children: [
+          {
+            _type: 'span',
+            text: 'Welcome2Sorrento was born from a simple love story – between two people and between them and this magical corner of Italy. Created and maintained by an Italian/British couple who have made the Sorrento Peninsula their home, this website is our way of sharing the insider knowledge, hidden gems, and authentic experiences that make this region so special.',
+          },
+        ],
+      },
+      {
+        _type: 'block',
+        children: [
+          {
+            _type: 'span',
+            text: 'After years of living here, exploring every beach, dining at countless restaurants, and discovering secret viewpoints known only to locals, we realized we had accumulated a treasure trove of information that could help travelers experience Sorrento the way it\'s meant to be experienced – authentically, deeply, and memorably.',
+          },
+        ],
+      },
+      {
+        _type: 'block',
+        children: [
+          {
+            _type: 'span',
+            text: 'We\'re not just guidebook writers or tourism professionals – we\'re locals who genuinely love this place and want to help you fall in love with it too.',
+          },
+        ],
+      },
+    ],
+  },
+  mission: 'Our mission is to help travelers discover the authentic Sorrento – beyond the tourist traps and into the heart of what makes this place truly magical.',
+  services: [
+    {
+      title: 'Local Expertise',
+      description: 'We live here year-round and know Sorrento inside out – from hidden beaches to the best morning cappuccino',
+      icon: 'MapPin',
+    },
+    {
+      title: 'Honest Reviews',
+      description: 'No sponsored content or paid placements – just genuine recommendations we\'d give our friends',
+      icon: 'Heart',
+    },
+    {
+      title: 'Personal Touch',
+      description: 'We\'re real people who respond to every message and genuinely care about your experience',
+      icon: 'Users',
+    },
+    {
+      title: 'Always Updated',
+      description: 'Living here means we know immediately when a new restaurant opens or when things change',
+      icon: 'Sparkles',
+    },
+  ],
+  seo: {
+    metaTitle: 'About Us - Local Experts | Welcome2Sorrento',
+    metaDescription: 'Learn about Welcome2Sorrento - created by an Italian/British couple who live in Sorrento and share authentic travel advice.',
+  },
+}
+
+// Contact Page (Singleton)
+const contactPage = {
+  _id: 'contactPage',
+  _type: 'contactPage',
+  title: 'Get in Touch',
+  subtitle: 'We\'re here to help plan your perfect Sorrento experience',
+  contactInfo: {
+    email: 'info@welcome2sorrento.com',
+    phone: '+39 081 878 1234',
+    whatsapp: '+39 339 123 4567',
+    address: 'Based in Sorrento, Campania, Italy',
+  },
+  businessHours: {
+    weekdays: '9:00 AM - 6:00 PM (CET)',
+    weekends: '10:00 AM - 4:00 PM (CET)',
+  },
+  faqs: [
+    {
+      question: 'What\'s included in the booking service?',
+      answer: 'We handle restaurant reservations, accommodation booking, tour arrangements, transportation coordination, and provide real-time support via WhatsApp during your trip.',
+    },
+    {
+      question: 'How much does the service cost?',
+      answer: 'We charge a fixed, transparent fee based on the complexity of your needs. Contact us for a personalized quote - most travelers find our service pays for itself through insider access and time saved.',
+    },
+    {
+      question: 'How far in advance should I book?',
+      answer: 'For peak season (June-August), we recommend booking 2-3 months in advance. For other times of year, 3-4 weeks is usually sufficient for most services.',
+    },
+    {
+      question: 'Do you only help with Sorrento?',
+      answer: 'We cover Sorrento and the entire surrounding area including Capri, the Amalfi Coast, Naples, Pompeii, Ischia, Procida, and more.',
+    },
+    {
+      question: 'Can you help with last-minute bookings?',
+      answer: 'Yes! While we prefer advance notice, we do our best to accommodate last-minute requests. WhatsApp us for the quickest response.',
+    },
+    {
+      question: 'What makes you different from other travel services?',
+      answer: 'We actually live in Sorrento year-round and personally know the owners of many restaurants and hotels. We provide genuine local insights, not just what\'s in guidebooks.',
+    },
+  ],
+  socialMedia: {
+    instagram: 'https://instagram.com/welcome2sorrento',
+    facebook: 'https://facebook.com/welcome2sorrento',
+  },
+  seo: {
+    metaTitle: 'Contact Us - Travel Planning & Booking | Welcome2Sorrento',
+    metaDescription: 'Contact Welcome2Sorrento for personalized travel planning, restaurant reservations, and local expertise. WhatsApp support available.',
+  },
+}
+
 // Helper function to create documents
 async function createDocuments() {
   console.log('Starting seed data import...\n')
@@ -619,11 +877,39 @@ async function createDocuments() {
       console.log(`✓ Created: ${specialty.name}`)
     }
 
+    // Create Site Settings (Singleton)
+    console.log('\nCreating site settings...')
+    await client.createOrReplace(siteSettings)
+    console.log('✓ Created: Site Settings')
+
+    // Create About Page (Singleton)
+    console.log('\nCreating about page...')
+    await client.createOrReplace(aboutPage)
+    console.log('✓ Created: About Page')
+
+    // Create Contact Page (Singleton)
+    console.log('\nCreating contact page...')
+    await client.createOrReplace(contactPage)
+    console.log('✓ Created: Contact Page')
+
     console.log('\n✅ Seed data import completed successfully!')
-    console.log('\nNext steps:')
+    console.log('\n📊 Summary:')
+    console.log(`   • ${blogPosts.length} blog posts`)
+    console.log(`   • ${restaurants.length} restaurants`)
+    console.log(`   • ${accommodations.length} accommodations`)
+    console.log(`   • ${activities.length} activities`)
+    console.log(`   • ${destinations.length} destinations`)
+    console.log(`   • ${testimonials.length} testimonials`)
+    console.log(`   • ${localSpecialties.length} local specialties`)
+    console.log('   • 1 site settings document')
+    console.log('   • 1 about page document')
+    console.log('   • 1 contact page document')
+    console.log('\n🎨 Next steps:')
     console.log('1. Visit your Sanity Studio at http://localhost:3333')
-    console.log('2. Add images to your content')
-    console.log('3. Review and publish all documents')
+    console.log('2. Add images to your content (especially activities, restaurants, accommodations)')
+    console.log('3. Review and customize the content')
+    console.log('4. Update contact information with your real details')
+    console.log('5. All documents are now ready to use!')
   } catch (error) {
     console.error('❌ Error importing seed data:', error)
     throw error

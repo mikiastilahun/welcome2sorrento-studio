@@ -15,6 +15,9 @@ export default defineCliConfig({
     projectId,
     dataset,
   },
-  studioHost: process.env.SANITY_STUDIO_STUDIO_HOST || '', // Visit https://www.sanity.io/docs/environment-variables to leanr more about using environment variables for local & production.
-  autoUpdates: true,
+  studioHost: process.env.SANITY_STUDIO_STUDIO_HOST || 'welcome2sorrento',
+  deployment: {
+    appId: 'rrw73rk5k38dzw9wp6uka98d',
+    autoUpdates: true,
+  },
 })

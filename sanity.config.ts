@@ -19,10 +19,35 @@ export default defineConfig({
         S.list()
           .title('Content')
           .items([
+            // Singletons
+            S.listItem()
+              .title('⚙️ Site Settings')
+              .child(
+                S.document()
+                  .schemaType('siteSettings')
+                  .documentId('siteSettings')
+              ),
+            S.listItem()
+              .title('📄 About Page')
+              .child(
+                S.document()
+                  .schemaType('aboutPage')
+                  .documentId('aboutPage')
+              ),
+            S.listItem()
+              .title('📧 Contact Page')
+              .child(
+                S.document()
+                  .schemaType('contactPage')
+                  .documentId('contactPage')
+              ),
+            S.divider(),
+            // Blog
             S.listItem()
               .title('Blog Posts')
               .child(S.documentTypeList('blogPost').title('Blog Posts')),
             S.divider(),
+            // Travel Content
             S.listItem()
               .title('Restaurants')
               .child(S.documentTypeList('restaurant').title('Restaurants')),
@@ -37,6 +62,7 @@ export default defineConfig({
               .title('Destinations')
               .child(S.documentTypeList('destination').title('Destinations')),
             S.divider(),
+            // Other Content
             S.listItem()
               .title('Local Specialties')
               .child(S.documentTypeList('localSpecialty').title('Local Specialties')),
