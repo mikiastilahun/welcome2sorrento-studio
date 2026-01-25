@@ -10,8 +10,18 @@ import localSpecialty from './localSpecialty'
 import aboutPage from './aboutPage'
 import contactPage from './contactPage'
 import siteSettings from './siteSettings'
+import sorrentoPage from './sorrentoPage'
+import eatPage from './eatPage'
+import stayPage from './stayPage'
+import doPage from './doPage'
+import surroundingPage from './surroundingPage'
+import blogPage from './blogPage'
+import privacyPage from './privacyPage'
+import termsPage from './termsPage'
+import errorPage from './errorPage'
 
 export const schemaTypes = [
+  // Content types
   blockContent,
   post,
   restaurant,
@@ -21,7 +31,18 @@ export const schemaTypes = [
   blogPost,
   testimonial,
   localSpecialty,
+
+  // Page documents
+  siteSettings,
   aboutPage,
   contactPage,
-  siteSettings,
+  sorrentoPage,
+  eatPage,
+  stayPage,
+  doPage,
+  surroundingPage,
+  blogPage,
+  privacyPage,
+  termsPage,
+  errorPage,
 ]
